@@ -25,9 +25,9 @@ class SignupScreen extends StatelessWidget {
               Text(
                 'It was popularised in the 1960s with the release of Letraset sheetscontaining Lorem Ipsum.',
                 style: TextStyle(
-                  fontSize: 30.sp,
+                  fontSize: 20,
                   fontWeight: FontWeight.bold,
-                  color: Colors.blue,
+                  color: Colors.black,
                 ),
               ),
               SizedBox(height: 18.h),
